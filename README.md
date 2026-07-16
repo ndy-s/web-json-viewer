@@ -2,8 +2,6 @@
 
 **A secure browser extension that beautifully renders your JSON responses directly in the tab.**
 
----
-
 ## Why I Built This
 
 It started with a small annoyance that kept growing.
@@ -18,16 +16,12 @@ Because of **security**. When you look under the hood, many third-party extensio
 
 So I built **JSON Web Viewer**, a browser extension that automatically detects and renders JSON responses right in your tab. Everything stays right on your machine. No external sites, no third-party tracking, no data leaks. You visit the URL, the formatted tree appears securely, and life moves on.
 
----
-
 ## What It Does
 
 - **Auto Detection**: Automatically detects JSON pages by content-type and body content. It intercepts the raw page and injects a clean, minimalistic UI directly into the page.
 - **Interactive Tree**: Collapsible/expandable nodes with depth guides. Color-coded syntax highlighting for strings, numbers, booleans, null, and keys.
 - **Dark / Light Theme**: Auto-detects system preference with a manual toggle in the top corner for premium dark mode or clean light mode.
 - **Zero Bloat**: Extremely lightweight and lightning-fast. No popups, no tracking, and no unnecessary UI clutter. Just pure JSON formatting.
-
----
 
 ## Getting Started
 
@@ -59,16 +53,12 @@ If you're looking to modify the code, you can run the development server which w
 npm run dev
 ```
 
----
-
 ## Tech Stack
 
 - **TypeScript** for extension logic
 - **Vite** + **@crxjs/vite-plugin** for fast builds and hot-reload
 - **Manifest V3** for cross-browser compatibility
 - Pure vanilla JS/CSS for zero-dependency rendering
-
----
 
 ## License
 MIT
