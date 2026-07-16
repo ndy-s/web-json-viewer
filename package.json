@@ -1,0 +1,28 @@
+{
+  "name": "web-json-viewer",
+  "version": "1.0.0",
+  "description": "A beautiful, feature-rich browser extension that automatically detects and renders JSON responses with an interactive viewer.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ndy-s/web-json-viewer.git"
+  },
+  "keywords": [
+    "json",
+    "viewer",
+    "browser-extension",
+    "formatter"
+  ],
+  "author": "ndy-s",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.0.0-beta.33",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}
